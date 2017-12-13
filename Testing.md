@@ -1,3 +1,6 @@
+Clone the repository. Open it on WebStorm or any IDE. In the terminal, enter the project directory. Run the command 'npm install' to get the dependencies. Start mongo database in another terminal tab. Run the project by the command 'node server.js'
+In the browser, navigate to 'http://localhost:4000/#!/'
+
 Users and their roles
 1. admin/admin - user with admin role
 2. alice/alice 	    - user with user role (regular logged in user)
