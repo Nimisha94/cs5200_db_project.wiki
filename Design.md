@@ -1,3 +1,5 @@
+![](https://go.gliffy.com/go/share/swmj2q8t02iu4sku5918)
+
 1. There are 5 types of users in this application - user, dealer, production house, admin and an anonymous user
      User has details such as - username, password, first name, last name, address
      Dealer has details such as - username, password, dealer name, dealer location
