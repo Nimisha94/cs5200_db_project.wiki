@@ -3,20 +3,19 @@ In the browser, navigate to 'http://localhost:4000/#!/'
 
 Users and their roles
 1. admin/admin - user with admin role
-2. alice/alice 	    - user with user role (regular logged in user)
+2. alice/alice 	    - user with production house role (regular logged in user)
 3. bob/bob	    - user with dealer role 
-4. charlie/charlie - user with production house role
-
+4. charlie/charlie - user with user role 
 Registering users
 
-alice/alice
+charlie/charlie
 1. Click on Register link in the upper right corner of the navbar
-2. Username-alice
-    Password-alice
+2. Username-charlie
+    Password-charlie
     Type of user - choose ‘User’ radio button
-     Firstname - Alice
-     Lastname - Wonderland
-     Address - Boston, MA 
+     Firstname - Charlie
+     Lastname - Brown
+     Address - LA 
 3. Click on Register button
 
 bob/bob
@@ -28,12 +27,12 @@ bob/bob
      Dealer Location - Malden, MA
 3. Click on Register button
 
-charlie/charlie
+alice/alice
 1. Click on Register link in the upper right corner of the navbar
-2. Username-charlie
-    Password-charlie
+2. Username-alice
+    Password-alice
     Type of user - choose ‘Production House’ radio button
-     Production House Name - Charlie Brown
+     Production House Name - Alice Wonderland
      Address - LA
 3. Click on Register button
 
@@ -45,7 +44,7 @@ admin/admin
 3. Click on Register button
 
 1. A user related to a domain object
-	- Login using charlie/charlie Choose ‘Production House’ radio button while logging in
+	- Login using alice/alice Choose ‘Production House’ radio button while logging in
 	- Type the name ‘Harry Potter’ in the search box and click on ‘Search’ button
 	- Click on the first search result displayed, which is ’Harry Potter and the Philosopher’s Stone’
 	- Type 500 in Quantity text box and 10 in Cost per unit text box
@@ -68,7 +67,7 @@ admin/admin
 	- An order confirmation page will be displayed. 
 	- Click on Orders link on the nav bar. Order will be displayed with the status on its top saying ‘Order Placed’.
 	- Click on logout
-	- Login using charlie/charlie Choose ‘Production House’ while logging in
+	- Login using alice/alice Choose ‘Production House’ while logging in
 	- Click on My Sold Items link on the nav bar
 	- An order will be displayed. Click on Approve Order button
 	- Click on Logout
@@ -77,13 +76,13 @@ admin/admin
 	- Click on logout
 
 3. A user searches for a list of domain objects that match a criteria
-	- Login using alice/alice Choose ‘User’ radio button while logging in
+	- Login using charlie/charlie Choose ‘User’ radio button while logging in
 	- Type the name ‘Harry Potter’ in the search box and click on ‘Search’ button
 	- A list of search results appear that match the typed text
 	- Click on logout
 
 4. A user views details of a particular domain object listed in the search results
-	- Login using alice/alice Choose ‘User’ radio button while logging in
+	- Login using charlie/charlie Choose ‘User’ radio button while logging in
 	- Type the name ‘Harry Potter’ in the search box and click on ‘Search’ button
 	- A list of search results appear that match the typed text
 	- Click on the first search result. A page with the details about the movie is shown.
@@ -91,18 +90,18 @@ admin/admin
 
 5. A user views all domain objects related to the user
 	- Login using bob/bob Choose ‘Dealer’ radio button while logging in
-	- Click on Cart link on the nav bar
+	- Click on Orders link on the nav bar
 	- A page showing the previous order is shown. The status on top of it is Delivered
 	- Click logout
 
 6. A user views all other users related to the user
-	- Login using charlie/charlie Choose ‘Production House’ radio button while logging in
+	- Login using alice/alice Choose ‘Production House’ radio button while logging in
 	- Click on Sold Items on the nav bar
 	- A list showing the orders from dealers is shown. (Production house sees a list of dealers who ordered their movies - user related to user)
 	- Click on logout
 
 7. A domain object related to another domain object
-	- Login using alice/alice Choose ‘User’ radio button while logging in
+	- Login using charlie/charlie Choose ‘User’ radio button while logging in
 	- Type the name ‘Harry Potter’ in the search box and click on ‘Search’ button
 	- Click on the first search result displayed, which is ’Harry Potter and the Philosopher’s Stone’
 	- In the Available Dealers, you will see Bob Marley listed with 50 left (which were bought from Charlie Brown Production House) and Cost is 20% more than the price for which alice bought from charlie.($12)
@@ -117,7 +116,7 @@ admin/admin
 	- Click on My Sold Items link on the nav bar
 	- An order will be displayed. Click once on Approve Order button
 	- Click on Logout
-	- Login using alice/alice Choose ‘User’ radio button while logging in
+	- Login using charlie/charlie Choose ‘User’ radio button while logging in
 	- Click on Orders link on the nav bar. Order will be displayed with the status on its top updated to ‘Delivered’.
 	- Click on logout
 
