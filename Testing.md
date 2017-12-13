@@ -6,6 +6,7 @@ Users and their roles
 2. alice/alice 	    - user with production house role (regular logged in user)
 3. bob/bob	    - user with dealer role 
 4. charlie/charlie - user with user role 
+
 Registering users
 
 charlie/charlie
